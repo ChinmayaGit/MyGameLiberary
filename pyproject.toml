@@ -1,0 +1,21 @@
+[project]
+name = "game-library"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "python-multipart",
+  "openpyxl",
+  "rapidocr",
+  "onnxruntime",
+]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
